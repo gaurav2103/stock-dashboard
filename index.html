@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Stock Trend Alerts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="boot" class="boot">Loading…</div>
+
+  <form id="login" class="login-card" hidden>
+    <div class="brand"><span class="logo">▲</span> Stock Trend Alerts</div>
+    <p class="muted">Sign in to view your dashboard</p>
+    <label>Username <input id="username" autocomplete="username" autocapitalize="none" required /></label>
+    <label>Password <input id="password" type="password" autocomplete="current-password" required /></label>
+    <label class="remember"><input id="remember" type="checkbox" /> Keep me signed in on this device</label>
+    <button type="submit" class="btn primary block">Sign in</button>
+    <p id="login-error" class="error" role="alert"></p>
+  </form>
+
+  <div id="app" hidden>
+    <header class="topbar">
+      <div class="brand"><span class="logo">▲</span> Stock Trend Alerts</div>
+      <div class="user">
+        <span id="whoami" class="whoami"></span>
+        <button id="logout" type="button" class="btn ghost-light" hidden>Log out</button>
+      </div>
+    </header>
+
+    <section class="toolbar">
+      <div class="controls">
+        <label class="field">Date <select id="date"></select></label>
+        <input id="search" type="search" placeholder="Search ticker or company" />
+      </div>
+      <div id="sync" class="sync" hidden>
+        <button type="button" class="btn" data-sync="trends" title="Trend Starts, Trend Ends and Watchlist">⟳ Sync trends</button>
+        <button type="button" class="btn" data-sync="news" title="Today's stocks to watch">⟳ Sync stocks to watch</button>
+        <button type="button" class="btn primary" data-sync="all">⟳ Sync all</button>
+      </div>
+    </section>
+    <div id="sync-status" class="sync-status" hidden></div>
+
+    <nav id="tabs" class="tabs">
+      <button data-tab="trendStarts" class="active">Trend Starts <span class="count" id="c-trendStarts"></span></button>
+      <button data-tab="trendEnds">Trend Ends <span class="count" id="c-trendEnds"></span></button>
+      <button data-tab="watchlist">Watchlist <span class="count" id="c-watchlist"></span></button>
+      <button data-tab="news">Stocks to Watch <span class="count" id="c-news"></span></button>
+      <button data-tab="alerts">Alerts <span class="count" id="c-alerts"></span></button>
+      <button data-tab="logins" id="tab-logins" hidden>Login log</button>
+    </nav>
+
+    <main>
+      <p id="meta" class="meta"></p>
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

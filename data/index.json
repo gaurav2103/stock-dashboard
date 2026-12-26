@@ -1,0 +1,35 @@
+{
+ "dates": [
+  "2026-12-26",
+  "2026-12-25",
+  "2026-12-24",
+  "2026-12-23",
+  "2026-12-22",
+  "2026-12-21"
+ ],
+ "updatedAt": "2026-12-25T18:56:25.737Z",
+ "newsDates": [
+  "2026-12-24",
+  "2026-12-23",
+  "2026-12-22",
+  "2026-12-21",
+  "2026-12-18"
+ ],
+ "users": [
+  {
+   "id": "c92e705e00c00ac019d23925afdb2eeea1b738f3b1df5ec90b3529f61544d161",
+   "salt": "delO5kHHME3HVCQTpFYVCw==",
+   "enc": 1,
+   "iv": "yvkZkYgk+mjeaKKR",
+   "data": "+c90oE9QpCufDNMVge7YUw6SlK/5J9hC7fgMqE5R3aBFbzmUNLzHjFxZGF7ibZhohC8SgNsJcBUXJQXy2Gn2Tdizwt3yRHl+GtLLf93hVcHPCqHXyFnlxhO8dmjw64ne4nM="
+  },
+  {
+   "id": "186aa19682e952d97f48bc1bf1b733d91702a780650be03dbe7fe283d7a40c55",
+   "salt": "AOfpxQbS67tkpGN6oaR85w==",
+   "enc": 1,
+   "iv": "8GE6h8jVOr74la4a",
+   "data": "0WL60Q8X6DFtlPqlpv25MB+eFK/bPFuFbZ9RJRWH9QmAT55sfg2lAMrJdgLr7lHfBv4a2NYHTefgI2oJCLC6/VI8Eeh9KtkjeU1fPUO+3m050MhhEvPth1aANgfa6XkCPQ=="
+  }
+ ],
+ "v": 2
+}
